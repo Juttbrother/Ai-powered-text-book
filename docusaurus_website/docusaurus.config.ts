@@ -15,14 +15,14 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://faizanalifsd.github.io',
+  url: 'https://juttbrother.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/hackathon_1/',
+  baseUrl: '/Ai-powered-text-book/',
 
   // GitHub pages deployment config.
-  organizationName: 'faizanalifsd', // GitHub org/user name.
-  projectName: 'hackathon_1', // Repo name.
+  organizationName: 'Juttbrother', // GitHub org/user name.
+  projectName: 'Ai-powered-text-book', // Repo name.
 
   onBrokenLinks: 'throw',
 
@@ -73,7 +73,7 @@ const config: Config = {
           label: 'Chapters',
         },
 {
-          href: 'https://github.com/faizanalifsd/hackathon_1',
+          href: 'https://github.com/Juttbrother/Ai-powered-text-book',
           label: 'GitHub',
           position: 'right',
         },
@@ -96,7 +96,7 @@ const config: Config = {
           items: [
             {
               label: 'GitHub',
-              href: 'https://github.com/faizanalifsd/hackathon_1',
+              href: 'https://github.com/Juttbrother/Ai-powered-text-book',
             },
             {
               label: 'Panaversity',
