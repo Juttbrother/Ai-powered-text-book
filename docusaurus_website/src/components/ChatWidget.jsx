@@ -1,10 +1,9 @@
 import React, { useState, useEffect, useRef } from "react";
 import "../../src/css/chat.css";
 
-// Set this to your Render.com backend URL after deployment
 const BACKEND_URL =
   process.env.NODE_ENV === "production"
-    ? "https://physical-ai-book-api.onrender.com"
+    ? "https://ai-powered-text-book.vercel.app"
     : "http://localhost:8002";
 
 const WELCOME_MSG = {
